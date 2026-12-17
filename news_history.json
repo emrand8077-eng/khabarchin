@@ -1,12 +1,5 @@
 [
   {
-    "title": "Saudi Arabia downs missiles fired at Riyadh after Houthi attack on pipeline",
-    "summary": "Saudi forces intercept two missiles fired towards Riyadh, hours after reporting damage to key East-West pipeline.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/10/saudi-arabia-downs-missiles-fired-at-riyadh-after-houthi-attack-on-pipeline?traffic_source=rss",
-    "published_at": "2026-11-10T08:00:32.346353"
-  },
-  {
     "title": "Attacks escalate between Saudi-led forces and Yemen’s Iran-backed Houthis",
     "summary": "Saudi Arabia says it intercepted missiles fired by the Iran-backed Houthis in Yemen as attacks between them escalate.",
     "source": "Al Jazeera",
@@ -698,5 +691,12 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
     "published_at": "2026-12-17T03:19:00.908845"
+  },
+  {
+    "title": "Tanker struck by projectile in Strait of Hormuz, UKMTO says",
+    "summary": "TEHRAN, Dec. 17 (MNA) – A tanker has been struck by an unknown projectile while transiting outbound through the Strait of Hormuz, the United Kingdom Maritime Trade Operations (UKMTO) says.",
+    "source": "Mehr",
+    "link": "https://en.mehrnews.com/news/250180/Tanker-struck-by-projectile-in-Strait-of-Hormuz-UKMTO-says",
+    "published_at": "2026-12-17T10:09:16.580414"
   }
 ]
